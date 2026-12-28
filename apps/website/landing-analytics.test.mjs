@@ -7,7 +7,8 @@ test('only the production root sends a sanitized view', async () => {
   const id = 'G-' + '0'.repeat(10); // offline fixture
   const scripts = [];
   const location = { origin, pathname: '/' };
-  globalThis.window = { location };
+  const window = { location };
+  globalThis.window = window;
   globalThis.document = {
     title: 'Home',
     referrer: 'https://example.org/path?private',
