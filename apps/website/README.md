@@ -138,6 +138,6 @@ After deployment, verify the canonical origin and social preview using the real 
 
 All primary product links point to [axvrma/prism](https://github.com/axvrma/prism), with issues at [axvrma/prism/issues](https://github.com/axvrma/prism/issues). The repository name, extension package name, and website product links use Prism. No repository settings or remotes were changed.
 
-The parent project's [MIT license](../../LICENSE) applies. Geist fonts use SIL Open Font License 1.1; the full notices ship in `public/fonts`. Dependencies retain their own licenses. React Flow attribution remains visible. There are no invented adoption metrics, testimonials, Marketplace links, or security guarantees.
+The parent project's [Apache License 2.0](../../LICENSE) applies. Geist fonts use SIL Open Font License 1.1; the full notices ship in `public/fonts`. Dependencies retain their own licenses. React Flow attribution remains visible. There are no invented adoption metrics, testimonials, Marketplace links, or security guarantees.
 
 Implementation references: [React Flow accessibility](https://reactflow.dev/learn/advanced-use/accessibility), [Vite static deployment](https://vite.dev/guide/static-deploy).

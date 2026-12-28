@@ -1,6 +1,6 @@
 # Third-party notices
 
-Generated from installed production dependencies. The extension is MIT licensed; bundled dependencies retain their respective licenses.
+Generated from installed production dependencies. The extension is Apache-2.0 licensed; bundled dependencies retain their respective licenses.
 
 ## @types/d3-color@3.1.3
 

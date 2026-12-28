@@ -96,8 +96,6 @@ An error such as `node:util does not provide an export named styleText` means an
 
 Run `npm run verify`, `npm run test:browser` (after `npx playwright install chromium`), and `npm run test:extension` for the remaining checks. The production host/browser bundles exclude development dependencies. [Release checks, budgets and manual Azure validation](docs/branch-flow/release-verification.md) · [existing-system audit](docs/architecture/existing-system.md) · [implementation checklist](docs/branch-flow/implementation-checklist.md).
 
-MIT · Built by Abhishek Verma. Bundled libraries retain their licenses in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-
 ## Prism marketing website
 
 The standalone React website lives in [`apps/website`](apps/website/README.md). It has independent dependencies, tests, and Netlify configuration. Website development does not require building or packaging the extension.
@@ -115,3 +113,13 @@ npm run brand:check
 ```
 
 The synchronization command uses the website’s existing Sharp development dependency; it adds no runtime dependency to the extension. `npm run verify` checks that the generated vectors still match the website. The raster icon uses the same mark on the website’s dark surface; the Activity Bar variant is monochrome to follow VS Code’s icon treatment.
+
+## License
+
+Licensed under the [Apache License 2.0](LICENSE). Copyright 2025-2026 [Abhishek Verma](https://axvrma.com).
+
+You are welcome to use, change and share this code. If you redistribute it or something built from it, keep the license and the attribution in [NOTICE](NOTICE), and state what you changed. Suggested credit:
+
+> Based on [Prism](https://github.com/axvrma/prism) by [Abhishek Verma](https://axvrma.com)
+
+Bundled libraries keep their own licenses, listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
