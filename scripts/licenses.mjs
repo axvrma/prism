@@ -8,7 +8,7 @@ function visit(node) {
     }
 }
 visit(tree);
-let text = '# Third-party notices\n\nGenerated from installed production dependencies. The extension is MIT licensed; bundled dependencies retain their respective licenses.\n';
+let text = '# Third-party notices\n\nGenerated from installed production dependencies. The extension is Apache-2.0 licensed; bundled dependencies retain their respective licenses.\n';
 for (const [name, directory] of [...found].sort(([a], [b]) => a.localeCompare(b))) {
     const metadata = JSON.parse(await readFile(directory + '/package.json', 'utf8'));
     text += `\n## ${name}\n\nLicense: ${metadata.license || 'See package license'}\n`;

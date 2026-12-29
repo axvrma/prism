@@ -179,7 +179,7 @@ export function App() {
                 <FolderGit2 size={14} /> Built for Azure DevOps
               </span>
               <span>
-                <Github size={14} /> Open source. MIT licensed.
+                <Github size={14} /> Open source. Apache 2.0 licensed.
               </span>
               <span>
                 <ShieldCheck size={14} /> Explicit actions. Always.
@@ -385,7 +385,7 @@ export function App() {
                   <span>
                     <i /> VS Code Extension
                   </span>
-                  <span>MIT License</span>
+                  <span>Apache License 2.0</span>
                 </div>
               </div>
             </Reveal>
@@ -436,7 +436,7 @@ export function App() {
             </nav>
           </div>
           <div className="footer-bottom">
-            <span>© {new Date().getFullYear()} Prism. MIT licensed.</span>
+            <span>© {new Date().getFullYear()} Prism. Apache 2.0 licensed.</span>
             <span>
               Built by{" "}
               <a href="https://github.com/axvrma">
