@@ -307,6 +307,7 @@
     "overrides": {
         "@vscode/vsce": {
             "@azure/identity": "4.13.0",
+            "minimatch": "^11.0.30",
             "@azure/msal-node": {
                 "uuid": "^11.1.1"
             }
